@@ -1,0 +1,20 @@
+node_modules/
+__pycache__/
+*.pyc
+
+# 由 scripts/setup.mjs 在本机生成（含绝对路径），不入库
+cordis.patch.yml
+
+# 运行期数据 / 日志
+outcomes.json
+usage.jsonl
+data/user-nodes.json
+data/user-cards.json
+data/outcomes.json
+data/usage.jsonl
+*.tmp
+*.tmp-*
+*.log
+*.bak
+.DS_Store
+Thumbs.db
