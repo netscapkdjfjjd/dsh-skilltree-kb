@@ -1,0 +1,95 @@
+{
+  "version": 2,
+  "title": "SkillTree KB 示例知识库",
+  "root": {
+    "id": "root",
+    "title": "SkillTree KB 示例知识库",
+    "summary": "随插件附带的最小示例，用于验证检索、写入与调用日志；不是完整知识库。",
+    "tags": [
+      "demo",
+      "skilltree-kb"
+    ],
+    "content": "这是 dsh-skilltree-kb 的最小示例数据。你可以用 kb_add / kb_learn 在本目录写入自己的内容，或者把 KB_DATA_DIR 指向已有的知识库目录。",
+    "refs": [],
+    "requires": [],
+    "kinds": [
+      "general"
+    ],
+    "primary": "general",
+    "children": [
+      {
+        "id": "reference",
+        "title": "参考与规范",
+        "summary": "示例分支：知识卡字段与写入检查。",
+        "tags": [
+          "demo",
+          "reference"
+        ],
+        "content": "reference 分支收集使用说明与规范类节点。",
+        "refs": [],
+        "requires": [],
+        "kinds": [
+          "general",
+          "tooling"
+        ],
+        "primary": "general",
+        "children": [
+          {
+            "id": "reference/knowledge-spec",
+            "title": "知识卡写法",
+            "summary": "示例节点：合格经验卡需要触发词、现象、根因、方案、失效条件与证据。",
+            "tags": [
+              "demo",
+              "schema"
+            ],
+            "content": "经验卡通过 kb_learn 写入。需要提供 id、title、trigger（至少 2 个）、symptom、cause、fix、invalid_when、evidence；scope 与 tier 在受控词表内；新卡默认 trust=observed、outcome=null。evidence 必须带可核验定位（路径/URL/日期/行号/实测输出/日志等）。",
+            "refs": [],
+            "requires": [],
+            "kinds": [
+              "general",
+              "tooling"
+            ],
+            "primary": "general",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "tooling",
+        "title": "工具链",
+        "summary": "示例分支：本地工具的通用经验。",
+        "tags": [
+          "demo",
+          "tooling"
+        ],
+        "content": "tooling 分支放工具链、检查与自动化类经验。",
+        "refs": [],
+        "requires": [],
+        "kinds": [
+          "tooling",
+          "general"
+        ],
+        "primary": "tooling",
+        "children": [
+          {
+            "id": "tooling/demo",
+            "title": "示例工具条目",
+            "summary": "示例节点：一个可被 kb_context 检索的最小节点。",
+            "tags": [
+              "demo",
+              "tooling"
+            ],
+            "content": "这是一个通用示例节点，不包含任何特定项目信息。可以把它替换成你的真实笔记，或直接删除示例数据、改用你自己的 KB_DATA_DIR。",
+            "refs": [],
+            "requires": [],
+            "kinds": [
+              "tooling"
+            ],
+            "primary": "tooling",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

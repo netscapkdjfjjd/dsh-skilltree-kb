@@ -1,0 +1,55 @@
+{
+  "name": "dsh-skilltree-kb",
+  "version": "1.0.2",
+  "description": "Five-level on-demand skill tree knowledge base for DeepSeek Harness (DSH): local MCP server with topic nodes, experience cards, trust levels, byte budgets, lint gate, and silent local usage logs.",
+  "license": "MIT",
+  "author": "netscapkdjfjjd",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/netscapkdjfjjd/dsh-skilltree-kb.git"
+  },
+  "homepage": "https://github.com/netscapkdjfjjd/dsh-skilltree-kb#readme",
+  "bugs": {
+    "url": "https://github.com/netscapkdjfjjd/dsh-skilltree-kb/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp",
+    "knowledge-base",
+    "skill-tree",
+    "local-first"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": "^0.4.0-rc.1",
+    "node": ">=18"
+  },
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "dsh-skilltree-kb": "server/index.cjs"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "server",
+    "data",
+    "locale",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "test": "node test/smoke.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

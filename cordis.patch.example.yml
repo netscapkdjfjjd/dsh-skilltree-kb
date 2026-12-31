@@ -1,0 +1,15 @@
+# 复制本文件为 cordis.patch.yml 并填入本机路径；
+# 或者直接运行 `node scripts/setup.mjs [--data-dir <知识库目录>]` 自动生成。
+- insert:
+    - id: skilltree-kb-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: skilltree_kb
+        transport: stdio
+        command: "C:/path/to/node.exe"  # 你的 Node 可执行文件
+        args:
+          - "C:/path/to/dsh-skilltree-kb/server/index.cjs"
+        # 可选：指向你自己的知识库目录；省略则使用插件 data/ 下的示例数据
+        # env:
+        #   KB_DATA_DIR: "C:/path/to/your-kb-data"
+        failOnStartupError: true

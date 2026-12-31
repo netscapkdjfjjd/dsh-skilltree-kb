@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "schemaVersion": 2,
+  "tiers": [
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "scopes": [
+    "game_specific",
+    "engine_specific",
+    "mod_dev",
+    "reverse",
+    "art",
+    "tooling"
+  ],
+  "trustLevels": [
+    "observed",
+    "validated",
+    "confirmed",
+    "reviewed"
+  ],
+  "cards": [
+    {
+      "id": "demo-usage-log",
+      "title": "示例卡：确认知识库调用日志已被记录",
+      "scope": "tooling",
+      "tier": "L1",
+      "trigger": [
+        "示例：查看调用日志",
+        "demo usage log",
+        "知识库调用日志在哪里"
+      ],
+      "symptom": "调用知识库工具后想确认它是否留下了本地日志。",
+      "cause": "MCP server 每次工具调用都会静默追加到 usage.jsonl，但不会在工具返回或对话里显示。",
+      "fix": "读取知识库目录（或 KB_USAGE_FILE 指定的文件）下 usage.jsonl 的最后几行，按 tool、args.query、hits 字段统计。",
+      "invalid_when": "修改了 KB_USAGE_FILE 或删除了 usage.jsonl 时，旧记录不在默认路径；仅适用于本插件。",
+      "evidence": "2026-12-31 示例数据：server/index.cjs 的 logUsage() 追加写入；可运行 node test/smoke.mjs 复核。",
+      "links": [
+        "reference/knowledge-spec"
+      ],
+      "trust": "observed",
+      "outcome": null
+    }
+  ]
+}

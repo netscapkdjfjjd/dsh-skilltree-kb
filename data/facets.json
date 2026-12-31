@@ -1,0 +1,12 @@
+{
+  "kinds": {
+    "game_specific": "该游戏专属经验",
+    "engine_specific": "该引擎专属经验",
+    "mod_dev": "Mod 开发经验",
+    "reverse": "逆向经验",
+    "art": "美术与提示词经验",
+    "tooling": "工具链与环境经验",
+    "design_platform": "玩法设计与平台经验",
+    "general": "通用总纲"
+  }
+}

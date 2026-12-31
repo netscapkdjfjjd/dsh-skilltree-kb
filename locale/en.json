@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Skill tree knowledge base",
+    "description": "Five-level on-demand knowledge base: loads only matched branches and prerequisites, with customizable add, update, and remove nodes.",
+    "detail": "docs/DETAIL.md"
+  }
+}
